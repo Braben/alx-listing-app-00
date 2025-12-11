@@ -3,7 +3,7 @@ import { CardProps, PropertyProps } from "../../interfaces";
 
 const Card: React.FC<{ property: PropertyProps }> = ({ property }) => {
   return (
-    <div className="border rounded-xl overflow-hidden shadow-md hover:shadow-lg transition duration-200 bg-white">
+    <div className="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden cursor-pointer border border-gray-100">
       <img
         src={property.image}
         className="h-56 w-full object-cover"

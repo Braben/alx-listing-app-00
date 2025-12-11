@@ -16,8 +16,7 @@ export const SAMPLE_LISTINGS = [
     price: 120,
   },
 ];
-/////////////
-/////////
+
 export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
   {
     name: "Villa Ocean Breeze",
@@ -34,7 +33,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "4-6",
     },
-    image: "../assets/images/List1.png",
+    image: "../assets/images/image1.png",
     discount: "",
   },
   {
@@ -52,7 +51,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "2",
       occupants: "5-7",
     },
-    image: "../assets/images/List2.png",
+    image: "../assets/images/image2.png",
     discount: "30",
   },
   {
@@ -70,7 +69,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "1",
       occupants: "2-3",
     },
-    image: "../assets/images/List3.png",
+    image: "../assets/images/image3.png",
     discount: "",
   },
   {
@@ -88,7 +87,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "2",
       occupants: "2-4",
     },
-    image: "../assets/images/List 4.png",
+    image: "../assets/images/image4.png",
     discount: "15",
   },
   {
@@ -106,7 +105,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "2",
       occupants: "4-6",
     },
-    image: "../assets/images/List 4-1.png",
+    image: "../assets/images/image5.png",
     discount: "20",
   },
   {
@@ -124,7 +123,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "4",
       occupants: "8-10",
     },
-    image: "../assets/images/List 6.png",
+    image: "../assets/images/image6.png",
     discount: "",
   },
   {
@@ -142,7 +141,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "4-5",
     },
-    image: "../assets/images/List 7.png",
+    image: "../assets/images/image7.png",
     discount: "10",
   },
   {
@@ -160,7 +159,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "5-6",
     },
-    image: "../assets/images/List 8.png",
+    image: "../assets/images/image8.png",
     discount: "25",
   },
   {
@@ -178,7 +177,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "1",
       occupants: "2-3",
     },
-    image: "../assets/images/List 9.png",
+    image: "../assets/images/image9.png",
     discount: "",
   },
   {
@@ -196,7 +195,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "2",
       occupants: "5-7",
     },
-    image: "../assets/images/List 10.png",
+    image: "../assets/images/image9.1.png",
     discount: "40",
   },
   {
@@ -214,7 +213,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "4",
       occupants: "6-8",
     },
-    image: "../assets/images/List 11.png",
+    image: "../assets/images/image10.png",
     discount: "50",
   },
   {
@@ -232,7 +231,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "4-6",
     },
-    image: "../assets/images/List 12.png",
+    image: "../assets/images/image11.png",
     discount: "",
   },
   {
@@ -250,7 +249,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "2",
       occupants: "2-4",
     },
-    image: "../assets/images/List 13.png",
+    image: "../assets/images/image12.png",
     discount: "35",
   },
   {
@@ -268,7 +267,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "1",
       occupants: "2",
     },
-    image: "../assets/images/List 14.png",
+    image: "../assets/images/image13.png",
     discount: "",
   },
   {
@@ -286,7 +285,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "4",
       occupants: "6-8",
     },
-    image: "../assets/images/List 15.png",
+    image: "../assets/images/image14.png",
     discount: "20",
   },
   {
@@ -304,7 +303,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "1",
       occupants: "2-4",
     },
-    image: "../assets/images/List 16.png",
+    image: "../assets/images/image15.png",
     discount: "25",
   },
   {
@@ -322,7 +321,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "6-8",
     },
-    image: "https://example.com/image17.jpg",
+    image: "../assets/images/image17.png",
     discount: "30",
   },
   {
@@ -340,7 +339,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "4-5",
     },
-    image: "https://example.com/image18.jpg",
+    image: "../assets/images/image18.png",
     discount: "",
   },
   {
@@ -358,7 +357,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "5",
       occupants: "8-10",
     },
-    image: "https://example.com/image19.jpg",
+    image: "../assets/images/image19.png",
     discount: "60",
   },
   {
@@ -376,7 +375,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "4-5",
     },
-    image: "https://example.com/image20.jpg",
+    image: "../assets/images/image16.png",
     discount: "",
   },
 ];
